@@ -41,7 +41,3 @@ The script generates CSV profiles, inlet temperature sensitivity, and four plots
 - [CSTR sizing](polymath/cstr.txt)
 - [Equilibrium](polymath/equilibrium.txt)
 
-Paste the corresponding model into the DEQ or NLE solver. Python verification was executed successfully; POLYMATH inputs have not been executed in POLYMATH itself.
-
-## Skills
-Nonisothermal reactor design, thermodynamics, reaction kinetics, numerical methods, process optimization, Python, SciPy and POLYMATH modeling.
