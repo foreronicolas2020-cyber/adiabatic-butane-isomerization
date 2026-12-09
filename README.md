@@ -41,3 +41,7 @@ The script generates CSV profiles, inlet temperature sensitivity, and four plots
 - [CSTR sizing](polymath/cstr.txt)
 - [Equilibrium](polymath/equilibrium.txt)
 
+
+## Extension: Nonisothermal reactors with heat exchange
+
+[Explore the heat-exchange and thermal-safety study](heat-exchange/README.md). Fogler Example 12–1: four reactor configurations, corrected parallel-reactor basis, exact countercurrent boundary-value solution, textbook validation, hot-spot detection, and runnable Colab/POLYMATH models.
